@@ -1,0 +1,11 @@
+User-agent: *
+Disallow: /addTeacher
+Disallow: /editTeachers
+Disallow: /preferences
+Disallow: /routine
+Disallow: /add/
+Disallow: /edit/
+Disallow: /teachers
+Disallow: /teacher/
+Disallow: /courses
+Disallow: /generate
